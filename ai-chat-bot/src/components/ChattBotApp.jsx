@@ -1,0 +1,49 @@
+import './ChattBotApp.css'
+
+const  ChatBotApp = ()=>{
+    return <div className="chat-app">
+        <div className='chat-list'>
+            <div className='chat-list-header'>
+                <h2>Chat List</h2>
+                <i className="bx bx-edit-alt new-chat"></i>
+            </div>
+            <div className="chat-list-ite">
+                <h4>Chat 20/07/2024 12:00 PM</h4>
+                <i className="bx bx-x circle"></i>
+            </div>
+            <div className="chat-list-ite">
+                <h4>Chat 20/07/2024 12:00 PM</h4>
+                <i className="bx bx-x circle"></i>
+            </div>
+            <div className="chat-list-ite">
+                <h4>Chat 20/07/2024 12:00 PM</h4>
+                <i className="bx bx-x circle"></i>
+            </div>
+            <div className="chat-window">
+                <div className="chat-title">
+                    <h3>Chat with AI</h3>
+                    <i className="bx bx-arrow-back arrow"></i>
+                </div>
+                <div className="chat">
+                    <div className="prompt">Hi, How are you?</div>
+                    <span>12:59:51 PM</span>
+                </div>
+                <div className="chat">
+                    <div className="response">Hello!, I'm Just a Computer program. I don't have feelings, but I'm here to assist you. How can I help you today?</div>
+                    <span>12:59:51 PM</span>
+                </div>
+                <div className="typing">
+                    Typing...
+                </div>
+            </div>
+            <div className="msg-form">
+                <i className="fa fa-solid fa-face smail emoji"></i>
+                <input type="text" name="" className='msg-input' id="" placeholder='Type a message' />
+                <i className=" fafa-solid fa-paper-plane"></i>
+            </div>
+        </div>
+    </div>
+
+}
+
+export default ChatBotApp;
