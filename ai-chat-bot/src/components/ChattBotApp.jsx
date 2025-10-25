@@ -19,6 +19,7 @@ const  ChatBotApp = ()=>{
                 <h4>Chat 20/07/2024 12:00 PM</h4>
                 <i className="bx bx-x circle"></i>
             </div>
+            </div>
             <div className="chat-window">
                 <div className="chat-title">
                     <h3>Chat with AI</h3>
@@ -35,13 +36,14 @@ const  ChatBotApp = ()=>{
                 <div className="typing">
                     Typing...
                 </div>
+                <div className="msg-form">
+                    <i className="fa fa-solid fa-face smail emoji"></i>
+                    <input type="text" name="" className='msg-input' id="" placeholder='Type a message' />
+                    <i className=" fafa-solid fa-paper-plane"></i>
+                </div>
             </div>
-            <div className="msg-form">
-                <i className="fa fa-solid fa-face smail emoji"></i>
-                <input type="text" name="" className='msg-input' id="" placeholder='Type a message' />
-                <i className=" fafa-solid fa-paper-plane"></i>
-            </div>
-        </div>
+            
+      
     </div>
 
 }
